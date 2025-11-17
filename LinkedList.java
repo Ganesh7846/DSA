@@ -118,6 +118,14 @@ class llop{
     public static void printHello(){
         System.out.println("Hello world");
     }
+
+    public static String greet(String str) {
+        if(str == "GoodMorning"){
+            return "GoogMorning, Have a Nice Day:>";
+        }
+        return "Good AfterNoon,Sweet Dreams :<";
+        
+    }
 }
 
 
