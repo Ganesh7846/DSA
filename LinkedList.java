@@ -114,6 +114,10 @@ class llop{
         }
         head = prev;
     }
+
+    public static void printHello(){
+        System.out.println("Hello world");
+    }
 }
 
 
